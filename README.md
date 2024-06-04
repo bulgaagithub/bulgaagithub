@@ -5,7 +5,7 @@ Hi. I'm Erdenebulgan, a software developer (+5 years) who likes to work with Jav
   Node.js, PWA, GraphQL, TDD)
 * Mobile Application developer (Flutter, Dart, React Native, Java (Android))
 
-In the past years, I've been working with Mobicom Corporation's Outsourcing Development team on web front-end development, web performance optimization, best practices in modern web development (React.js & Python(FastAPI)), and UX improvements.
+In the past years, I've been working with Mobicom Corporation's Outsourcing Development team on web front-end development, web performance optimization, best practices in modern web development (React.js & Python(FastAPI)), and UI improvements.
 
 These days I'm passionate about machine learning technologies and mainly focusing on becoming a machine learning engineer.
 
